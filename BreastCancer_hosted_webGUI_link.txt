@@ -1,0 +1,6 @@
+Name: Adeyanju Ifeoluwa
+Matric Number: 22CD032107
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Pickle
+Live URL: https://breastcancerprojectadeyanjuifeoluwa22cd032107-i6fvo68smskuyzle.streamlit.app/
+GitHub Repository Link: https://github.com/ife-aj/BreastCancer_Project_AdeyanjuIfeoluwa_22CD032107
